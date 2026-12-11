@@ -30,6 +30,7 @@ function Conny.JsonToTable(FileName) -- FileName is provided as the path and ful
 		return
 	end
 	local Data = File:read("*all")
+	Data = Conny.Tablify.Execute("NORMAL", Data, "\n")
 	
 end
 
